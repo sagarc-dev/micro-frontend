@@ -1,0 +1,11 @@
+cd mfe-inbox && npm install && npm start
+
+cd mfe-compose && npm install && npm start
+
+cd mfe-contacts && npm install && npm start
+
+cd mfe-settings && npm install && npm start
+
+cd mfe-dashboard && npm install && npm start
+
+cd shell-app && npm install && npm start
